@@ -248,6 +248,21 @@ with tab2:
                         f"{log['timestamp']}  |  risk={log['risk_score']}  |  decision={log['decision']}"
                     )
                 st.code("\n".join(formatted))
+                st.markdown(
+                    """
+                    <div style="
+                        margin-top:12px;
+                        padding:10px 12px;
+                        border-radius:8px;
+                        border:1px solid #f59e0b;
+                        background-color:rgba(245,158,11,0.12);
+                        color:#fbbf24;
+                        font-weight:600;
+                        width:fit-content;
+                    ">EMAIL</div>
+                    """,
+                    unsafe_allow_html=True
+                )
         else:
             st.error("Failed to fetch logs.")
 
@@ -310,3 +325,4 @@ with tab4:
 
 st.divider()
 st.caption("Bastion — Policy Enforcement & Prompt Security Layer")
+
